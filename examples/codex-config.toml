@@ -1,0 +1,23 @@
+# Codex CLI (v0.171.0+) experimental MCP custom status line
+# Merge these sections into ~/.codex/config.toml
+
+[features]
+tui_extensions_statusline = true
+
+[mcp_servers.ai_statusline]
+command = "python3"
+args = ["/Users/YOUR_USERNAME/dev/ai-statusline/statusline.py", "--mcp", "--order", "codex,agy"]
+
+[tui]
+status_line_provider = { server = "ai_statusline", tool = "get_statusline" }
+
+# Fallback: built-in Codex status line items (if you disable custom status_line_provider)
+# status_line = [
+#   "model-with-reasoning",
+#   "current-dir",
+#   "git-branch",
+#   "context-remaining",
+#   "five-hour-limit",
+#   "weekly-limit"
+# ]
+# status_line_use_colors = true

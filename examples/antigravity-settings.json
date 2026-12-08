@@ -1,0 +1,9 @@
+{
+  "statusLine": {
+    "type": "command",
+    "command": "~/dev/ai-statusline/statusline.py --host agy --order agy,codex",
+    "padding": 0,
+    "enabled": true,
+    "stack_with_default": false
+  }
+}
